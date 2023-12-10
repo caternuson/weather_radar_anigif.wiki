@@ -29,5 +29,8 @@ https://www.google.com/maps/@{lat},{lon},{z}z
 ex:
 https://www.google.com/maps/@47.42,-122.59,6z
 
-The PNGs generated from the rainviewer API do not match to browser rendered Google map using same lat/lon/z.
+Use the 256 option for `size` when fetching tiles from rainviewer. Those appear
+to be rendered 1:1. Then, crude simple hack - create equivalent Google Map URL
+(see above) and open in a browser. Screen capture that. Then somehow (gimp, etc.)
+crop out 256x256 square in the center.
 
