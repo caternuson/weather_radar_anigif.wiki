@@ -45,3 +45,10 @@ and then `-P` to specify:
 ```
 firefox -P "CLI" --screenshot ~/page.png --window-size 800,600 https://www.google.com/maps/@47.42,-122.59,8z
 ```
+
+Use the above to render an image larger than final and then crop out final.
+```
+firefox --screenshot ~/page.png --window-size 512,512 https://www.google.com/maps/@47.42,-122.59,8z
+mogrify -crop '256x256+128+128' page.png
+```
+Note that `mogrify` overwrites the original image.
