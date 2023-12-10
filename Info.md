@@ -34,3 +34,14 @@ to be rendered 1:1. Then, crude simple hack - create equivalent Google Map URL
 (see above) and open in a browser. Screen capture that. Then somehow (gimp, etc.)
 crop out 256x256 square in the center.
 
+Firefox CLI Screenshot
+======================
+Ex:
+```
+firefox --screenshot ~/page.png --window-size 800,600 https://www.google.com/maps/@47.42,-122.59,6z
+```
+If firefox complains about already running, can use a dummy profile. Use `about:profiles` to create
+and then `-P` to specify:
+```
+firefox -P "CLI" --screenshot ~/page.png --window-size 800,600 https://www.google.com/maps/@47.42,-122.59,8z
+```
