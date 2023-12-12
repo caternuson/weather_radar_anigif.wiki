@@ -20,8 +20,30 @@ https://tilecache.rainviewer.com/v2/radar/1702149600/512/6/47.42/-122.59/4/1_1.p
 {host}+{path}/{size}/{z}/{lat}/{lon}/{color}/{smooth}_{snow}.png
 
 
+
 Weather Map to Google Map
 =========================
+
+* [Google Maps URLs](https://developers.google.com/maps/documentation/urls/get-started)
+* [Displaying a Map]( https://www.google.com/maps/@?api=1&map_action=map&parameters) 
+
+Base URL:
+```
+https://www.google.com/maps/@?api=1&map_action=map&parameters
+```
+where `parameters` are from:
+* `center` - lat/lon
+* `zoom` - 0 to 21
+* `basemap` - roadmap (default), satellite, or terrain
+* `layer` - none (default), transit, traffic, or bicycling
+
+ex:
+```
+https://www.google.com/maps/@?api=1&map_action=map&basemap=terrain&zoom=8&center=47.42%2C-122.59
+```
+
+Weather Map to Google Map (OLD)
+===============================
 Basic Google Map URL:
 ```
 https://www.google.com/maps/@{lat},{lon},{z}z
